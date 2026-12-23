@@ -26,3 +26,19 @@ dist/
 __pycache__/
 *.pyc
 .venv/
+
+# ---- Segredo nunca sobe ----
+.env
+.env.*
+!.env.example
+.mcp.json
+tokens.md
+segredo.key
+.netrc
+credentials.json
+service-account.json
+*.pem
+.claude/settings.local.json
+
+# Banco gerado pelo build, nunca versionado
+*.duckdb
